@@ -146,7 +146,7 @@ export default function App() {
         >
           <div className="flex items-center gap-2">
             <span className="text-xl font-extrabold tracking-tight bg-gradient-to-r from-plasma to-indigo-400 bg-clip-text text-transparent font-sans">
-              SimDash
+              SimTech
             </span>
             <div className="hidden md:flex items-center gap-1.5 px-2 py-0.5 rounded-full border border-plasma/20 bg-plasma/5">
               <span className="w-1.5 h-1.5 rounded-full bg-plasma animate-pulse"></span>
@@ -250,7 +250,7 @@ export default function App() {
           </div>
 
           <h1 className="text-4xl md:text-7xl font-sans tracking-tight text-ghost flex flex-col font-extrabold leading-none mb-6">
-            <span className="hero-title-part1 opacity-0">SimDash beyond</span>
+            <span className="hero-title-part1 opacity-0">SimTech beyond</span>
             <span className="hero-title-part2 font-serif italic text-plasma mt-2 text-5xl md:text-8xl font-normal tracking-wide opacity-0">
               the command line.
             </span>
@@ -315,7 +315,7 @@ export default function App() {
                 </div>
               </div>
               <p className="text-sm text-ghost/70 font-light leading-relaxed mb-6">
-                GROMACS, OpenMM, and AMBER trajectories ingestion in seconds. SimDash processes outputs securely in your browser.
+                GROMACS, OpenMM, and AMBER trajectories ingestion in seconds. SimTech processes outputs securely in your browser.
               </p>
             </div>
 
@@ -463,7 +463,7 @@ export default function App() {
                 Automated Analytical Compute
               </h3>
               <p className="text-sm md:text-base text-ghost/75 font-light leading-relaxed">
-                SimDash triggers instant parallel calculations to extract thermodynamic variables. View RMSD convergence metrics, molecular radius of gyration, and hydrogen bonds profiles rendered on premium interactive vector curves in milliseconds.
+                SimTech triggers instant parallel calculations to extract thermodynamic variables. View RMSD convergence metrics, molecular radius of gyration, and hydrogen bonds profiles rendered on premium interactive vector curves in milliseconds.
               </p>
             </div>
 
@@ -669,7 +669,7 @@ export default function App() {
             </div>
 
             <a 
-              href="mailto:labs@simdash.com?subject=Enterprise%20Request"
+              href="mailto:labs@simtech.com?subject=Enterprise%20Request"
               className="w-full text-center py-3 text-xs font-semibold text-ghost hover:text-white border border-white/10 hover:border-white/30 rounded-full transition-colors backdrop-blur-sm"
             >
               Contact Simulation Labs
@@ -684,7 +684,7 @@ export default function App() {
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-left mb-16">
           <div className="flex flex-col gap-4 md:col-span-2">
             <span className="text-2xl font-extrabold tracking-tight bg-gradient-to-r from-plasma to-indigo-400 bg-clip-text text-transparent">
-              SimDash
+              SimTech
             </span>
             <p className="text-sm font-light text-ghost/50 max-w-sm leading-relaxed">
               Transforming raw molecular dynamics simulations into beautiful, instantaneous, collaborative dashboards without coding.
@@ -721,7 +721,7 @@ export default function App() {
         </div>
 
         <div className="max-w-6xl mx-auto border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-[10px] font-mono text-ghost/35 uppercase tracking-wider">
-          <span>&copy; 2026 SimDash Inc. All research rights reserved.</span>
+          <span>&copy; 2026 SimTech Inc. All research rights reserved.</span>
           <span>Designed with high bio-fidelity.</span>
         </div>
       </footer>
